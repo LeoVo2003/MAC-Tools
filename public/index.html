@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=20261103o" />
+  <link rel="stylesheet" href="/style.css?v=20261204b" />
 </head>
 <body>
   <a class="skip-link" href="#content">Bỏ qua điều hướng</a>
@@ -240,6 +240,18 @@
 
         <!-- User Guide -->
         <section id="tab-run" class="run-workspace" hidden>
+          <section class="block run-guide" aria-labelledby="runGuideTitle">
+            <div class="block-head">
+              <h2 id="runGuideTitle">Tóm tắt nhanh</h2>
+            </div>
+            <ol class="guide-steps">
+              <li><strong>Fill data</strong> — dán WPM Project URL, tool tự điền Website, Username, Password, Email.</li>
+              <li><strong>Kiểm tra &amp; tick bước</strong> — sửa lại nếu cần, mặc định chạy đủ bước 1→6.</li>
+              <li><strong>Run</strong> — theo dõi Log đến <code>▶ Xong.</code> Lỗi giữa chừng: bỏ tick bước đã xong rồi bấm <strong>Resume</strong>.</li>
+              <li><strong>Copy Output</strong> — Login URL, Guide, User, Password để gửi khách hoặc dán vào Task.</li>
+            </ol>
+            <p class="muted small">Hủy dừng job đang chạy. Hàng đợi hiện job đang chờ. Live Chrome chỉ bật khi cần xem màn hình.</p>
+          </section>
           <div class="kpis" aria-label="Tổng quan">
             <div class="kpi kpi--running">
               <span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 4l14 8-14 8z"/></svg></span>
@@ -526,6 +538,6 @@
   </div>
   <script src="/socket.io/socket.io.js"></script>
   <script src="/colorpicker.js?v=20261103d"></script>
-  <script src="/app.js?v=20261103o"></script>
+  <script src="/app.js?v=20261204b"></script>
 </body>
 </html>
